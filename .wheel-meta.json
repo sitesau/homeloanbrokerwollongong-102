@@ -1,0 +1,19 @@
+{
+  "wheel_id": 150,
+  "structure": "umbrella",
+  "slug": "homeloanbrokerwollongong-102",
+  "project": "home-loan-broker-wollongong-costs-342c23cfe40c7bd6fa05fc6f199b5",
+  "parent_t1_ref": "homeloanbrokerwollongong-150",
+  "node_role": "feeder",
+  "money_target": "homeloanbrokerwollongong.com.au",
+  "primary_kw": "home loan broker wollongong costs",
+  "intended_url": "https://sitesau.github.io/homeloanbrokerwollongong-102/",
+  "writeback_nonce": "d16948a24b78f824",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/home-loan-broker-wollongong-12d4c15e98604e0ede7f46d2e71bff05ab7/",
+      "anchor": "home loan broker wollongong",
+      "rel": "follow"
+    }
+  ]
+}
